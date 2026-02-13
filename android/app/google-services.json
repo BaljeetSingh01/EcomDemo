@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "50181543615",
+    "project_id": "ecomdemo-9853e",
+    "storage_bucket": "ecomdemo-9853e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:50181543615:android:2c46f867480112260cd80a",
+        "android_client_info": {
+          "package_name": "com.ecomdemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbbdwkhvS21L1i77wpD0wykMgf_Epnwk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
